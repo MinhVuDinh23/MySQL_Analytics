@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+.pvtTable {
+  font-size: 0.8rem;
+  border-collapse: collapse;
+  width: 100%;
+}
+.pvtTable th, .pvtTable td {
+  border: 1px solid #e5e7eb;
+  padding: 4px 8px;
+}
+.pvtTable thead th {
+  background-color: #1e3a5f;
+  color: white;
+}
+.pvtTable .pvtRowLabel, .pvtTable .pvtColLabel {
+  background-color: #eff6ff;
+  font-weight: 600;
+}
+.pvtTable .pvtGrandTotal, .pvtTable .pvtRowTotalLabel {
+  background-color: #dbeafe;
+  font-weight: 700;
+}
+.pvtUi {
+  font-size: 0.85rem;
+}
+.pvtUi select, .pvtUi input {
+  font-size: 0.8rem;
+}

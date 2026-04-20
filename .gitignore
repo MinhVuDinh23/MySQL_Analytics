@@ -1,0 +1,6 @@
+app/backend/venv/
+app/frontend/node_modules/
+app/backend/__pycache__/
+app/backend/routers/__pycache__/
+*.pyc
+.env
