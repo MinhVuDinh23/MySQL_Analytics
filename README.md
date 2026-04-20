@@ -9,36 +9,42 @@
 ### Trang Dashboard
 
 <!-- Thêm ảnh tại đây -->
+<img width="2559" height="1495" alt="image" src="https://github.com/user-attachments/assets/5c0d66eb-bc62-449e-b977-af3d29c8ac1b" />
 
 ---
 
 ### Trang Doanh thu (Revenue)
 
 <!-- Thêm ảnh tại đây -->
+<img width="2559" height="1505" alt="image" src="https://github.com/user-attachments/assets/047da6f6-fcb8-4df0-9022-0f8657487327" />
 
 ---
 
 ### Trang Khách hàng (Customers)
 
 <!-- Thêm ảnh tại đây -->
+<img width="2557" height="1508" alt="image" src="https://github.com/user-attachments/assets/3b32f739-c017-494b-8792-7c18b2db2627" />
 
 ---
 
 ### Trang Đơn hàng (Orders)
 
 <!-- Thêm ảnh tại đây -->
+<img width="2559" height="1502" alt="image" src="https://github.com/user-attachments/assets/05d88d70-e192-4dc4-a333-7ce9cf0a9dd5" />
 
 ---
 
 ### Bảng Pivot
 
 <!-- Thêm ảnh tại đây -->
+<img width="2558" height="1503" alt="image" src="https://github.com/user-attachments/assets/04f825ca-e867-4684-9be1-f5c909dfc09e" />
 
 ---
 
 ### Chatbot
 
 <!-- Thêm ảnh tại đây -->
+<img width="863" height="1220" alt="image" src="https://github.com/user-attachments/assets/8fddfdea-9428-4d58-b95d-ea1c8f5cea93" />
 
 ---
 
@@ -224,7 +230,7 @@ Chatbot có thể trả lời các câu hỏi bằng tiếng Anh về:
 
 ## Tác giả
 
-- **Họ tên**: <!-- Thêm tên tại đây -->
-- **MSSV**: <!-- Thêm MSSV tại đây -->
-- **Lớp**: <!-- Thêm lớp tại đây -->
-- **Trường**: <!-- Thêm tên trường tại đây -->
+- **Họ tên**: <!-- Thêm tên tại đây --> Đinh Minh Vũ
+- **MSSV**: <!-- Thêm MSSV tại đây --> 23020648
+- **Lớp**: <!-- Thêm lớp tại đây --> K68I-CN
+- **Trường**: <!-- Thêm tên trường tại đây --> ĐHCN - ĐHQGHN
